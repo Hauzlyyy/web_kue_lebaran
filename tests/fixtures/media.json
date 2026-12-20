@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "nastar",
+    "file": "public/media/nastar.svg",
+    "icon": "gift",
+    "sha256": "6a195109573e4956f0583d8a0784e6bf8dae3ff1fd22ba1ddf81d991f55074a9"
+  },
+  {
+    "slug": "kastengel",
+    "file": "public/media/kastengel.svg",
+    "icon": "gift",
+    "sha256": "cd7c5e44cadec3e2817950e4b29b2ea4db034d662374dde72012366248f624e6"
+  },
+  {
+    "slug": "putri-salju",
+    "file": "public/media/putri-salju.svg",
+    "icon": "gift",
+    "sha256": "1135922d96747cf99da3535f1dcd478812b40cb577bbcfe4090aae7d86281f7b"
+  },
+  {
+    "slug": "sagu-keju",
+    "file": "public/media/sagu-keju.svg",
+    "icon": "gift",
+    "sha256": "f17ea026e2be630e5bb19305c6cf6b0b01817eebc50a9758754c53efd6c67ed1"
+  },
+  {
+    "slug": "semprit-susu",
+    "file": "public/media/semprit-susu.svg",
+    "icon": "leaf",
+    "sha256": "61aaf657df226758c635a0b585d4359c8eb1b1e095772662599670d1fee91037"
+  },
+  {
+    "slug": "lidah-kucing",
+    "file": "public/media/lidah-kucing.svg",
+    "icon": "leaf",
+    "sha256": "66c492b17e9795d4bd292dc664d84dd1063467c88285535ddd1f13ed97ea270a"
+  },
+  {
+    "slug": "kacang-jadul",
+    "file": "public/media/kacang-jadul.svg",
+    "icon": "leaf",
+    "sha256": "afbf390f1b811a6a43e96e1bfdd41b0671885e4853185b3c79289ae19b4d698c"
+  },
+  {
+    "slug": "coklat-chip",
+    "file": "public/media/coklat-chip.svg",
+    "icon": "package",
+    "sha256": "01d2c77a60b07b40d323713479438c4d0661e6cb3fdba75b21030fd14ba63659"
+  },
+  {
+    "slug": "choco-crunch",
+    "file": "public/media/choco-crunch.svg",
+    "icon": "package",
+    "sha256": "fce5c1bdfd7e6109b2cbbfd438710562eb32c0ce3c0e37b863da72290b540c21"
+  },
+  {
+    "slug": "brownies-mini",
+    "file": "public/media/brownies-mini.svg",
+    "icon": "package",
+    "sha256": "f53778e07688bb86da7defc4164d85eff7224c3469040d983965400bb20b6049"
+  },
+  {
+    "slug": "favicon",
+    "file": "src/app/icon.svg",
+    "icon": "gift",
+    "sha256": "e7a9d118973d5e99ae7f1823b50795bcd5f0c8440e12450a0f401484d4d47a86"
+  }
+]

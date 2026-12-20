@@ -1,0 +1,97 @@
+{
+  "library": "Lucide",
+  "version": "0.468.0",
+  "commit": "f12b0de177fbc2a6795e99be065887e72b237123",
+  "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123",
+  "license": "ISC; Feather-derived portions MIT",
+  "notices": [
+    "LICENSE",
+    "FEATHER-LICENSE"
+  ],
+  "adaptations": [
+    "Existing local icon names mapped to upstream names",
+    "SVG geometry converted to React JSX",
+    "Existing 1.6 stroke width, currentColor, size/style and aria-hidden retained"
+  ],
+  "entries": [
+    {
+      "name": "bag",
+      "upstream": "shopping-bag",
+      "path": "third-party/lucide/0.468.0/icons/shopping-bag.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/shopping-bag.svg",
+      "sha256": "355402d4ac02e4a6ed8a502c2196f45e197e986a0f7c050b9e02737579800206"
+    },
+    {
+      "name": "user",
+      "upstream": "user-round",
+      "path": "third-party/lucide/0.468.0/icons/user-round.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/user-round.svg",
+      "sha256": "84870f26f3faf8da45da84174517519e81b9e8f00319c78954fcbb74f50038a1"
+    },
+    {
+      "name": "search",
+      "upstream": "search",
+      "path": "third-party/lucide/0.468.0/icons/search.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/search.svg",
+      "sha256": "9322d964b61cf729b3a81210568d5a97eaf4a1f3239f25a056fda3013bf35611"
+    },
+    {
+      "name": "arrow",
+      "upstream": "arrow-right",
+      "path": "third-party/lucide/0.468.0/icons/arrow-right.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/arrow-right.svg",
+      "sha256": "288397fdb73bb4f783cf9eabb726ff47357df1d4e3f1201dd748090579f108b9"
+    },
+    {
+      "name": "menu",
+      "upstream": "menu",
+      "path": "third-party/lucide/0.468.0/icons/menu.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/menu.svg",
+      "sha256": "90a31b3ab1cf6c796b6024560324daf425233ae3c11f30818b182ce557bafa99"
+    },
+    {
+      "name": "close",
+      "upstream": "x",
+      "path": "third-party/lucide/0.468.0/icons/x.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/x.svg",
+      "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117"
+    },
+    {
+      "name": "leaf",
+      "upstream": "leaf",
+      "path": "third-party/lucide/0.468.0/icons/leaf.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/leaf.svg",
+      "sha256": "a6cd15ecfaed579da29311eedc19302209e82515be83bfeca114183b0318a56f"
+    },
+    {
+      "name": "gift",
+      "upstream": "gift",
+      "path": "third-party/lucide/0.468.0/icons/gift.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/gift.svg",
+      "sha256": "309aa193e6eb24ca76ccf7b6ab28262eaa1f7d55b53ddb6b2d1af1129f965d37"
+    },
+    {
+      "name": "box",
+      "upstream": "package",
+      "path": "third-party/lucide/0.468.0/icons/package.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/package.svg",
+      "sha256": "399c20ee3a2ef58300e30f4c930b8cfa52bbb8faf19053593b0ab027ffd45903"
+    },
+    {
+      "name": "check",
+      "upstream": "check",
+      "path": "third-party/lucide/0.468.0/icons/check.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/check.svg",
+      "sha256": "7f33acc9a77a61659531044525fc008edebe215bf4dcf1c789c8674ad3277db0"
+    },
+    {
+      "name": "trash",
+      "upstream": "trash-2",
+      "path": "third-party/lucide/0.468.0/icons/trash-2.svg",
+      "source": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/trash-2.svg",
+      "sha256": "e63698acf757d3043fcb4a9ea6ffceff9dd84708707eafc879c86b34a6ff2786"
+    }
+  ],
+  "licenseSha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+  "featherLicenseSha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+}

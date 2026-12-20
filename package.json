@@ -1,0 +1,33 @@
+{
+  "name": "cookie-demo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "DEMO KUE premium e-commerce simulation; no backend or payments.",
+  "scripts": {
+    "dev": "node scripts/start.mjs dev",
+    "build": "next build --webpack",
+    "start": "node scripts/start.mjs start",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit --incremental false",
+    "lint": "eslint .",
+    "test:browser": "node tests/browser.mjs --canonical",
+    "test:canonical": "node tests/browser.mjs --origin=http://localhost:3000 --canonical"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.5",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Keep byte-level integrity checks stable even on Windows.
+*.svg text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+third-party/** text eol=lf
+**/LICENSE text eol=lf
+**/FEATHER-LICENSE text eol=lf
+*.txt text eol=lf
