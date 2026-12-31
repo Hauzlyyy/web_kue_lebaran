@@ -45,7 +45,7 @@ npm ci
 npm run dev
 ```
 
-Open `localhost:3000` in your browser. Keep port 3000 available. Stop the development server with Ctrl+C before building for production.
+Open `http://localhost:3000` in your browser. Keep port 3000 available. Stop the development server with Ctrl+C before building for production.
 
 ### Local production build
 
@@ -66,6 +66,10 @@ npm audit
 npm run build
 npm run test:browser
 ```
+
+To test an existing server at `http://localhost:3000`, run `npm start` after building. In a second terminal, run `npm run test:canonical`. The suite checks the Demo Kue response header before opening pages and leaves the server running when it finishes.
+
+Both modes write successful test reports to `.qa/browser-<id>/report.json`. Git ignores the `.qa/` directory.
 
 ## Quality assurance
 

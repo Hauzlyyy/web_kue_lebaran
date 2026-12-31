@@ -50,7 +50,7 @@ test('all graphic cards and favicon match the manifest and pinned Lucide geometr
 });
 
 test('relative documentation references resolve within the source directory', async () => {
-  for (const name of ['README.md','ASSET-CREDITS.md','THIRD-PARTY-NOTICES.md']) {
+  for (const name of ['README.md', 'README.en.md', 'README.zh-CN.md', 'ASSET-CREDITS.md', 'THIRD-PARTY-NOTICES.md']) {
     const md = await readFile(name, 'utf8');
     for (const [,link] of md.matchAll(/\]\(([^)]+)\)/g)) {
       if (link.startsWith('https://')) continue;

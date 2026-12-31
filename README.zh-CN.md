@@ -43,7 +43,7 @@ npm ci
 npm run dev
 ```
 
-请确保端口 3000 可用，然后在浏览器中打开 `localhost:3000`。执行生产构建前，请按 Ctrl+C 停止开发服务器。
+请确保端口 3000 可用，然后在浏览器中打开 `http://localhost:3000`。执行生产构建前，请按 Ctrl+C 停止开发服务器。
 
 ### 本地生产构建
 
@@ -64,6 +64,10 @@ npm audit
 npm run build
 npm run test:browser
 ```
+
+如需测试在 `http://localhost:3000` 上运行的应用，请在构建后运行 `npm start`，然后在另一个终端运行 `npm run test:canonical`。测试会在打开页面之前检查 Demo Kue 的响应头，结束后服务器会继续运行。
+
+两种模式都会将成功的测试报告写入 `.qa/browser-<id>/report.json`。Git 会忽略 `.qa/` 目录。
 
 ## 质量检查
 
