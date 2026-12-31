@@ -45,7 +45,7 @@ npm ci
 npm run dev
 ```
 
-Buka `localhost:3000` di browser. Pastikan port 3000 tersedia. Hentikan server dengan Ctrl+C sebelum menjalankan build produksi.
+Buka `http://localhost:3000` di browser. Pastikan port 3000 tersedia. Hentikan server dengan Ctrl+C sebelum menjalankan build produksi.
 
 ### Build produksi lokal
 
@@ -66,6 +66,10 @@ npm audit
 npm run build
 npm run test:browser
 ```
+
+Untuk menguji aplikasi yang sudah berjalan di `http://localhost:3000`, jalankan `npm start` setelah build. Di terminal kedua, jalankan `npm run test:canonical`. Pengujian ini memeriksa identitas Demo Kue sebelum membuka halaman. Server tetap berjalan setelah tes selesai.
+
+Kedua mode menyimpan laporan tes yang berhasil di `.qa/browser-<id>/report.json`. Git mengabaikan folder `.qa/`.
 
 ## Hasil QA
 
